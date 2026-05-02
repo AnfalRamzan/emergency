@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "axios": "^1.15.2",
+    "expo-location": "^55.1.8",
+    "expo-speech-recognition": "^3.1.3"
+  }
+}

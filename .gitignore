@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+dist/
+build/
+*.log
+
+# Expo files
+.expo/
+expo-app/node_modules/
+expo-app/.expo/
+
+# Backup files
+*.bak
+*.old
+
+# Temporary files
+*.tmp
+*.temp
